@@ -18,8 +18,6 @@ We study whether a face attribute model is **fair across demographic groups**. W
 
 ## What the course expects (from project instructions)
 
-This is **not** a “download data + train one model + report accuracy” task. You must show:
-
 | Requirement | What it means for us |
 |-------------|----------------------|
 | Problem understanding | Explain *why* subgroup analysis matters for face attributes |
